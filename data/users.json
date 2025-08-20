@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Faizan",
+    "email": "faizan@gmail.com",
+    "password": "12341234"
+  },
+  {
+    "name": "Ali",
+    "email": "ok@gmail.com",
+    "password": "123"
+  },
+  {
+    "name": "Hamid Shaid",
+    "email": "hms@gmail.com",
+    "password": "123123123"
+  },
+  {
+    "name": "Faizan",
+    "email": "fa@gmail.com",
+    "password": "1478914789"
+  },
+  {
+    "name": "Nauman",
+    "email": "nauman@gmail.com",
+    "password": "1234512345"
+  },
+  {
+    "name": "Imran",
+    "email": "im@gmail.com",
+    "password": "1234"
+  },
+  {
+    "name": "Shahid",
+    "email": "shahid@gmail.com",
+    "password": "123123"
+  },
+  {
+    "name": "Nauman Ahmad",
+    "email": "nauman1@gmail.com",
+    "password": "123123"
+  }
+]
